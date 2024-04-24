@@ -33,6 +33,6 @@ Now you can run the three ECUs. You can run them all from the command line. Whil
 python3 ecu_turn_sense.py
 python3 kangaeru_gui.py
 ```
-# Screen shot
+# Kangaeru GUI
 The buttons toggle the general purpose outputs. The other values come from the Sense Hat ECU.
 ![Kangaeru GUI](https://github.com/peterkvt80/kangaeru/blob/main/kangaeru.png)
