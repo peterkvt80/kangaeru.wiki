@@ -1,1 +1,2 @@
-Welcome to the kangaeru wiki!
+Welcome to the Kangaeru wiki!
+
