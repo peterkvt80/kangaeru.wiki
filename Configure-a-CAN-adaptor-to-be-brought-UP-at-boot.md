@@ -1,6 +1,6 @@
 CAN adaptors usually need a few lines of code to be typed in before they run. It is inconvenient to do this every time. Follow these steps to get a CAN bus going automatically.
 
-To install the CAN modules edit this 
+## To install the CAN modules edit this file:
 ```
 sudo nano /etc/modules-load.d/can.conf
 ```
@@ -9,7 +9,7 @@ and insert these two lines
 can
 can_raw
 ```
-To configure the CAN port and bring it up
+## To configure the CAN bus and bring it up, edit this file:
 ```
 sudo nano /etc/systemd/network/80-can.network 
 ```
@@ -31,15 +31,12 @@ To install the code so that it always runs at start up type
 ```
 sudo systemctl enable systemd-networkd
 ```
-You can now reboot or type the follow line to activate the CAN bus. If
-To check that the CAN bus is available
-``
+## To check that the CAN bus is available
+```
 ip a
 ```
 It should include CAN0 bus with the status as UP. If it isn't then check everything, especially the case. for example, if you have a small k the CAN bus will not be usable.
 ```
-# bad
-BitRate=250k
-# good
-BitRate=250K
+BitRate=250k # bad
+BitRate=250K # good
 ```
